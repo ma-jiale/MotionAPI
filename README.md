@@ -1,11 +1,18 @@
+<div align="center">
+
 # MotionAPI
 
 [![Version](https://img.shields.io/github/v/release/ma-jiale/MotionAPI?include_prereleases&label=version)](https://github.com/ma-jiale/MotionAPI/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-MotionAPI is a self-hosted backend service that exposes standardized REST APIs for local image and video generation models, with priority support for **Minimax H3** and **Pika H3**. 
+</div>
+
+MotionAPI is a self-hosted backend service that exposes standardized REST APIs for local image and video generation models, with priority support for **Minimax H3** and **Pika H3**. Packaged for GPU-accelerated **Docker** deployment, it wraps local model inference behind uniform, OpenAI-compatible image endpoints and asynchronous video task interfaces—making local generative models easy to plug into node-based canvases, scripts, and production pipelines.
 
 > **Status:** MotionAPI is currently in early development. The deployment commands and specifications below outline the target v0.1 release architecture.
+
+<!-- TODO: Add an architecture diagram or API preview at docs/preview.png and uncomment the line below -->
+<!-- ![MotionAPI Architecture Overview](docs/preview.png) -->
 
 ## Features
 
@@ -82,4 +89,4 @@ MotionAPI is in its initial build phase, and feedback from early adopters helps 
 
 ## License
 
-This project is licensed under the **[MIT License](LICENSE)** 
+This project is licensed under the **[MIT License](LICENSE)** — see the [LICENSE](LICENSE) file for details.
